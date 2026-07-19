@@ -347,13 +347,21 @@ Each history table is linked to the Users table using a Foreign Key (`user_id`).
 
 ## 👨‍💻 Author
 
+<<<<<<< HEAD
 **Name:** USIRIKHA GNANA LAKSHMI SNIGDHA
+=======
+**Name:** Sanjay Benny Vemuri
+>>>>>>> acbfffed7fe1b02ffb199f3ecafb9cff2fbd3178
 
 **Project:** EduGenie AI
 
 **Technology Stack:** FastAPI, Python, HTML, CSS, JavaScript, SQLite, Google Gemini AI
 
+<<<<<<< HEAD
 **GitHub:** https://github.com/UsirikaGnanaLakshmiSnigdha/EduGenie-AI
+=======
+**GitHub:** https://github.com/your-github-username
+>>>>>>> acbfffed7fe1b02ffb199f3ecafb9cff2fbd3178
 
 ## 📄 License
 
